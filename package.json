@@ -1,0 +1,45 @@
+{
+  "name": "marketgen-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:all": "node scripts/dev-all.mjs",
+    "build": "next build",
+    "start": "next start",
+    "start:all": "node scripts/dev-all.mjs --prod",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "setup": "npm run ai:setup && prisma db push && npm run db:seed",
+    "db:push": "prisma db push",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:studio": "prisma studio",
+    "ai:setup": "node scripts/ai-setup.mjs",
+    "ai:dev": "node scripts/python.mjs -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload",
+    "ai:train": "node scripts/python.mjs ml_engagement_model.py",
+    "test:ai": "node scripts/python.mjs -m pytest tests -q -p no:cacheprovider",
+    "test": "npm run typecheck && npm run test:ai"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.16.0",
+    "bcryptjs": "^3.0.2",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "prisma": "^6.16.0",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,108 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  name         String
+  passwordHash String
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  brands       BrandProfile[]
+}
+
+model BrandProfile {
+  id                 String             @id @default(cuid())
+  userId             String
+  user               User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  companyName        String
+  industry           String
+  tagline            String             @default("")
+  description        String
+  usp                String             @default("")
+  targetAudience     String
+  audiencePainPoints String             @default("")
+  toneOfVoice        String             @default("Professionnel et inspirant")
+  communicationStyle String             @default("Vouvoiement")
+  brandKeywords      String             @default("")
+  forbiddenWords     String             @default("")
+  primaryColor       String             @default("#4F46E5")
+  secondaryColor     String             @default("#0EA5E9")
+  visualStyle        String             @default("Moderne, lumineux et minimaliste")
+  websiteUrl         String             @default("")
+  logoUrl            String             @default("") // logo en data URL (PNG/JPEG/WebP, max ~300 Ko)
+  createdAt          DateTime           @default(now())
+  updatedAt          DateTime           @updatedAt
+  products           Product[]
+  campaigns          Campaign[]
+  contents           MarketingContent[]
+}
+
+model Product {
+  id          String             @id @default(cuid())
+  brandId     String
+  brand       BrandProfile       @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  name        String
+  category    String             @default("Produit")
+  description String
+  keyBenefits String             @default("")
+  priceRange  String             @default("")
+  ctaUrl      String             @default("")
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+  contents    MarketingContent[]
+}
+
+model Campaign {
+  id          String             @id @default(cuid())
+  brandId     String
+  brand       BrandProfile       @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  name        String
+  objective   String             @default("NOTORIETE")
+  description String             @default("")
+  status      String             @default("ACTIVE") // DRAFT | ACTIVE | COMPLETED
+  startDate   DateTime?
+  endDate     DateTime?
+  targetPosts Int                @default(6)
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+  contents    MarketingContent[]
+}
+
+model MarketingContent {
+  id           String       @id @default(cuid())
+  brandId      String
+  brand        BrandProfile @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  productId    String?
+  product      Product?     @relation(fields: [productId], references: [id], onDelete: SetNull)
+  campaignId   String?
+  campaign     Campaign?    @relation(fields: [campaignId], references: [id], onDelete: SetNull)
+  title        String
+  contentType  String       @default("POST") // POST | SLOGAN | PRODUCT_DESCRIPTION | VIDEO_SCRIPT
+  platform     String       @default("INSTAGRAM") // INSTAGRAM | LINKEDIN | FACEBOOK | TIKTOK | WEB
+  objective    String       @default("ENGAGEMENT") // AWARENESS | ENGAGEMENT | CONVERSION | EDUCATION | LAUNCH
+  framework    String       @default("AIDA") // AIDA | PAS | STORYTELLING | HOOK_VALUE_CTA
+  angle        String       @default("Éducatif")
+  hook         String
+  body         String
+  cta          String       @default("")
+  hashtagsJson String       @default("{\"broad\":[],\"industry\":[],\"niche\":[]}")
+  keywordsJson String       @default("[]")
+  imagePrompt  String       @default("")
+  imageUrl     String       @default("")
+  visualRatio  String       @default("1:1")
+  bestTimeTip  String       @default("Mardi ou Jeudi entre 11h et 13h")
+  qualityScore Int          @default(85)
+  adJson       String       @default("{}") // éléments de la publicité (marque, badge, bouton, slogans, scènes…)
+  status       String       @default("DRAFT") // DRAFT | REVIEW | SCHEDULED | PUBLISHED
+  scheduledAt  DateTime?
+  publishedAt  DateTime?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+}

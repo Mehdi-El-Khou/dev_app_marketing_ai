@@ -1,0 +1,650 @@
+[
+  {
+    "id": "ad_transport_01",
+    "sector": "Transport & Logistique",
+    "tags": "transport logistique camion livraison express colis fret flotte routier messagerie cargo entrepot maroc b2b e-commerce",
+    "format": "POST",
+    "concept": "Le Coût Caché d'un Retard (Tension -> Soulagement)",
+    "trigger": "Pattern Interrupt + Évitement de perte client",
+    "poster_badge": "LIVRAISON 24H • GPS LIVE",
+    "poster_headline": "VOS COLIS. EN AVANCE.",
+    "hook": "Un colis en retard ne vous coûte pas 30 DH de livraison. Il vous coûte un client qui ne commandera plus jamais.",
+    "body_structure": "Scène vécue (client qui attend à 17h40) -> Contraste avec votre fiabilité -> 3 preuves concrètes (ramassage, délai 24h, suivi GPS live) -> Phrase signature forte.",
+    "cta": "Écrivez « TARIF » en commentaire pour recevoir notre grille pro en 2 min.",
+    "video_concept": "Split-Screen Brutal : Transport Classique vs Livraison Express Pro",
+    "video_hook": "Écran partagé : à gauche un client stressé qui appelle 5 fois, à droite un camion propre qui livre pile à l'heure.",
+    "video_tags": [
+      "truck",
+      "highway",
+      "delivery",
+      "cargo",
+      "warehouse"
+    ],
+    "photo_tags": [
+      "freight truck highway sunset",
+      "delivery van logistics city",
+      "modern logistics warehouse"
+    ]
+  },
+  {
+    "id": "ad_travel_01",
+    "sector": "Voyage, Mobilité & Tourisme",
+    "tags": "voyage travel autocar bus transport public navette vip tourisme excursion circuit vacances maroc casablanca marrakech tanger confort route",
+    "format": "POST",
+    "concept": "La Fin du Calvaire Routier (POV Prestige)",
+    "trigger": "Contraste sensoriel + Désir d'évasion",
+    "poster_badge": "CONFORT VIP • WIFI & CLIM",
+    "poster_headline": "VOYAGEZ EN PREMIÈRE CLASSE.",
+    "hook": "Vous aimez arriver à destination avec le dos en compote et zéro batterie ? Nous non plus.",
+    "body_structure": "POV 8h du matin -> Contraste entre trajets fatigants et confort VIP -> 3 bénéfices sensoriels (sièges inclinables, Wi-Fi fibre, silence/clim) -> Promesse d'évasion.",
+    "cta": "Réservez votre siège en 30 secondes — lien en bio ou WhatsApp.",
+    "video_concept": "POV Cinématique : Du stress routier au salon VIP roulant",
+    "video_hook": "Klaxon strident coupé net par un whoosh feutré -> Plan POV fenêtre panoramique au coucher du soleil.",
+    "video_tags": [
+      "travel",
+      "bus",
+      "road",
+      "highway",
+      "vacation"
+    ],
+    "photo_tags": [
+      "modern coach bus scenic road",
+      "luxury road trip sunset highway",
+      "travel window scenic landscape"
+    ]
+  },
+  {
+    "id": "ad_beauty_01",
+    "sector": "Cosmétiques, Beauté & Bien-être",
+    "tags": "cosmetique skincare beaute soin visage serum argan figue barbarie bio naturel parfum spa peau routine eclat maroc",
+    "format": "POST",
+    "concept": "Minimalisme Radical & Preuve Sensorielle",
+    "trigger": "Culpabilité routines compliquées + Preuve J+7",
+    "poster_badge": "99% NATUREL • ÉCLAT J+7",
+    "poster_headline": "3 GOUTTES. PURE LUMIÈRE.",
+    "hook": "Votre salle de bain déborde de 8 flacons… mais votre peau est toujours aussi fatiguée ?",
+    "body_structure": "Vérité qui dérange (surcharge chimique) -> Rituel minimaliste en 1 geste -> 3 résultats visibles (hydratation 24h, fini sec, éclat en 7 jours).",
+    "cta": "Testez la différence : -15% sur votre première routine jusqu'à dimanche.",
+    "video_concept": "ASMR Macro Texture + Défi Peau Nue 7 Jours",
+    "video_hook": "Plan macro goutte dorée sur la peau + texte : « J'ai remplacé 5 crèmes par ça. »",
+    "video_tags": [
+      "skincare",
+      "beauty",
+      "spa",
+      "nature",
+      "woman"
+    ],
+    "photo_tags": [
+      "minimalist skincare serum bottle",
+      "natural beauty glowing skin",
+      "luxury botanical cosmetic bottle"
+    ]
+  },
+  {
+    "id": "ad_food_01",
+    "sector": "Restauration, Café & Food",
+    "tags": "restaurant cafe coffee food burger pizza patisserie boulangerie cuisine traiteur menu livraison repas gourmand chef",
+    "format": "POST",
+    "concept": "Food Porn Sensoriel & FOMO Local",
+    "trigger": "Appétit visuel immédiat + Preuve sociale",
+    "poster_badge": "FAIT MAISON • FRAIS DU JOUR",
+    "poster_headline": "CHAUD. FONDANT. IRRÉSISTIBLE.",
+    "hook": "Ne regardez pas cette publication si vous n'avez pas encore déjeuné.",
+    "body_structure": "Détails sensoriels (pain tiède, sauce maison à 7h) -> 3 promesses rapides (servi en 10 min, livraison chaude 25 min, offre duo) -> Tag ami.",
+    "cta": "Taggez la personne qui vous doit ce repas ou commandez en 1 clic.",
+    "video_concept": "Slow-Motion Macro Crunch + Réaction Authentique",
+    "video_hook": "Son ASMR croustillant + gros plan ralenti -> « Le meilleur spot de la ville ? »",
+    "video_tags": [
+      "coffee",
+      "food",
+      "restaurant",
+      "cooking",
+      "cafe"
+    ],
+    "photo_tags": [
+      "artisan espresso coffee cafe",
+      "gourmet burger restaurant dish",
+      "fresh croissant bakery table"
+    ]
+  },
+  {
+    "id": "ad_realestate_01",
+    "sector": "Immobilier & Architecture",
+    "tags": "immobilier appartement villa maison residence promoteur architecture bureau location vente neuf luxe investissement",
+    "format": "POST",
+    "concept": "Projection de Vie & Rareté Patrimoniale",
+    "trigger": "Projection émotionnelle + Rareté",
+    "poster_badge": "LIVRAISON CLÉ EN MAIN",
+    "poster_headline": "VOTRE NOUVEL HORIZON.",
+    "hook": "Imaginez prendre votre café face à cette vue demain matin… à 10 minutes du centre-ville.",
+    "body_structure": "Immersion matinale -> 3 atouts architecturaux concrets (luminosité sud, finitions nobles, rendement/sécurité) -> Dernières unités.",
+    "cta": "Planifiez une visite privée cette semaine — places limitées.",
+    "video_concept": "Visite Cinématique 30s (Entrée -> Pièce de vie -> Terrasse)",
+    "video_hook": "Porte qui s'ouvre sur un salon baigné de soleil + texte : « 3 raisons d'investir ici en 2026 ».",
+    "video_tags": [
+      "architecture",
+      "house",
+      "interior",
+      "luxury",
+      "building"
+    ],
+    "photo_tags": [
+      "modern luxury apartment interior",
+      "contemporary villa architecture pool",
+      "bright minimalist living room"
+    ]
+  },
+  {
+    "id": "ad_fashion_01",
+    "sector": "Mode, E-commerce & Retail",
+    "tags": "mode fashion vetement chaussure sneaker boutique collection ecommerce promo soldes accessoire montre style luxe",
+    "format": "POST",
+    "concept": "Édition Limitée & Identité Statutaire",
+    "trigger": "Désir statutaire + FOMO stock limité",
+    "poster_badge": "ÉDITION LIMITÉE • DROP 2026",
+    "poster_headline": "NE SUIVEZ PLUS. IMPOSEZ.",
+    "hook": "Une pièce pensée pour ne jamais ressembler à tout le monde.",
+    "body_structure": "Détail matière/coupe -> Comment la porter au quotidien -> Stock limité + livraison rapide.",
+    "cta": "Shoppez votre taille avant rupture — livraison 24/48h.",
+    "video_concept": "Transitions Rythmées 3 Looks en 15 Secondes",
+    "video_hook": "Claquement de doigts synchronisé au beat -> 3 tenues ultra-propres en cuts rapides.",
+    "video_tags": [
+      "fashion",
+      "clothing",
+      "style",
+      "shopping",
+      "model"
+    ],
+    "photo_tags": [
+      "editorial fashion outfit studio",
+      "modern sneakers streetwear style",
+      "luxury boutique fashion display"
+    ]
+  },
+  {
+    "id": "ad_fitness_01",
+    "sector": "Sport, Fitness & Coaching",
+    "tags": "sport fitness gym musculation coaching sante perte poids entrainement bien-etre nutrition performance club",
+    "format": "POST",
+    "concept": "Déclic Transformation sans Excuses",
+    "trigger": "Urgence personnelle + Preuve méthode",
+    "poster_badge": "PROGRAMME 30 JOURS",
+    "poster_headline": "MOINS D'EXCUSES. PLUS DE RÉSULTATS.",
+    "hook": "Dans 30 jours, vous serez heureux d'avoir commencé aujourd'hui… ou encore en train d'attendre lundi prochain.",
+    "body_structure": "Réveil mental direct -> Méthode réaliste (35 min/jour, suivi coach, nutrition simple) -> Premiers résultats visibles.",
+    "cta": "Réservez votre séance d'essai offerte dès maintenant.",
+    "video_concept": "Montage Énergique Avant/Après + Chrono 30s",
+    "video_hook": "Son de chrono + entraînement intense -> « 35 minutes suffisent si vous faites ça. »",
+    "video_tags": [
+      "fitness",
+      "gym",
+      "workout",
+      "running",
+      "sport"
+    ],
+    "photo_tags": [
+      "modern gym fitness training",
+      "athletic runner workout lighting",
+      "personal trainer fitness studio"
+    ]
+  },
+  {
+    "id": "ad_tech_01",
+    "sector": "Tech, SaaS, IA & Services B2B",
+    "tags": "tech saas logiciel application ia ai digital web startup agence marketing conseil formation finance entreprise b2b automatisation",
+    "format": "POST",
+    "concept": "Chiffre Choc & Suppression de Friction",
+    "trigger": "Autorité B2B + ROI Temps/Argent",
+    "poster_badge": "GAIN : 8H / SEMAINE",
+    "poster_headline": "TRAVAILLEZ PLUS VITE. MIEUX.",
+    "hook": "Vous perdez encore 2 heures par jour sur des tâches qui devraient prendre 4 minutes.",
+    "body_structure": "Constat chiffré terrain -> Pourquoi les anciennes méthodes freinent la croissance -> 3 gains mesurables dès la semaine 1 -> Question pro.",
+    "cta": "Testez la démo en 5 minutes — zéro carte bancaire requise.",
+    "video_concept": "Hook Contrarian Face-Caméra + Démo Écran Express",
+    "video_hook": "« Arrêtez de faire ça à la main en 2026. » -> Démo rapide avec compteur de temps gagné.",
+    "video_tags": [
+      "technology",
+      "office",
+      "laptop",
+      "business",
+      "coding"
+    ],
+    "photo_tags": [
+      "modern tech office laptop workspace",
+      "startup team analytics screen",
+      "minimal corporate meeting room"
+    ]
+  },
+  {
+    "id": "ad_health_01",
+    "sector": "Santé, Clinique & Bien-être médical",
+    "tags": "santé clinique médecin cabinet dentaire dentiste kiné kinésithérapie laboratoire analyses rendez-vous consultation soins patient hôpital polyclinique",
+    "format": "POST",
+    "concept": "Le Rendez-vous qui ne se fait plus attendre (Réassurance)",
+    "trigger": "Réduction de l'anxiété + Preuve d'expertise",
+    "hook": "3 semaines d'attente pour une consultation ? Chez nous, c'est 48h. Et on vous rappelle la veille.",
+    "body_structure": "Frustration de l'attente -> Engagement de délai -> 3 garanties (équipe certifiée, équipement récent, suivi personnalisé) -> Réassurance humaine.",
+    "cta": "Prenez rendez-vous en 1 minute via WhatsApp — confirmation immédiate.",
+    "poster_badge": "RDV SOUS 48H",
+    "poster_headline": "VOTRE SANTÉ N'ATTEND PAS.",
+    "photo_tags": [
+      "modern medical clinic interior",
+      "doctor consultation smiling patient",
+      "dental clinic modern"
+    ],
+    "video_concept": "Chrono Réel : de la prise de RDV au sourire du patient",
+    "video_hook": "Un téléphone vibre : « RDV confirmé demain 10h ». Coupe sur un patient soulagé.",
+    "video_tags": [
+      "doctor",
+      "clinic",
+      "hospital",
+      "health",
+      "medical"
+    ]
+  },
+  {
+    "id": "ad_education_01",
+    "sector": "Éducation, Formation & Coaching scolaire",
+    "tags": "école formation cours soutien scolaire université langues anglais certification diplôme étudiant bac élève apprentissage centre de formation e-learning",
+    "format": "POST",
+    "concept": "Avant / Après la Formation (Projection de réussite)",
+    "trigger": "Aspiration + Peur de rater une opportunité",
+    "hook": "Il y a 6 mois, Salma n'osait pas parler anglais en réunion. Aujourd'hui, elle les anime.",
+    "body_structure": "Mini-histoire d'élève -> Méthode en 3 étapes -> Résultats mesurables (heures, niveau, certification) -> Places limitées.",
+    "cta": "Réservez votre test de niveau gratuit — places limitées cette session.",
+    "poster_badge": "TEST DE NIVEAU OFFERT",
+    "poster_headline": "PARLEZ. ENFIN.",
+    "photo_tags": [
+      "students classroom modern",
+      "online learning laptop student",
+      "graduation celebration students"
+    ],
+    "video_concept": "Transformation : premier cours hésitant vs présentation assurée",
+    "video_hook": "Plan serré sur des mains qui tremblent, puis la même personne applaudie sur scène.",
+    "video_tags": [
+      "students",
+      "classroom",
+      "learning",
+      "graduation",
+      "study"
+    ]
+  },
+  {
+    "id": "ad_auto_01",
+    "sector": "Automobile, Garage & Location de voitures",
+    "tags": "voiture automobile garage location véhicule concession entretien vidange pneus carrosserie occasion leasing auto location voiture aéroport",
+    "format": "POST",
+    "concept": "Les Clés en 10 Minutes (Simplicité radicale)",
+    "trigger": "Gain de temps + Transparence des prix",
+    "hook": "Vous louez une voiture ou vous négociez un traité de paix ? Chez nous : prix affiché, clés en 10 minutes.",
+    "body_structure": "Ironie sur l'expérience classique -> Promesse chiffrée -> 3 preuves (assurance incluse, livraison aéroport, zéro frais caché) -> Signature.",
+    "cta": "Réservez votre véhicule sur WhatsApp — livraison à l'aéroport offerte.",
+    "poster_badge": "ZÉRO FRAIS CACHÉ",
+    "poster_headline": "PRENEZ LA ROUTE. MAINTENANT.",
+    "photo_tags": [
+      "car keys handover dealership",
+      "modern car on scenic road",
+      "car rental airport"
+    ],
+    "video_concept": "POV Conducteur : de l'atterrissage au volant en 10 minutes",
+    "video_hook": "Avion qui atterrit, chrono à l'écran, des clés qui tombent dans une main à 09:58.",
+    "video_tags": [
+      "car",
+      "driving",
+      "road",
+      "automobile",
+      "keys"
+    ]
+  },
+  {
+    "id": "ad_finance_01",
+    "sector": "Banque, Finance & Assurance",
+    "tags": "banque finance assurance crédit prêt épargne investissement compte comptabilité fiscalité expert-comptable fintech paiement mutuelle retraite",
+    "format": "POST",
+    "concept": "Le Coût de l'Inaction (Chiffrage de la perte)",
+    "trigger": "Aversion à la perte + Autorité",
+    "hook": "Laisser 50 000 DH dormir sur un compte courant vous coûte environ 2 000 DH par an. Sans que vous le voyiez.",
+    "body_structure": "Calcul simple et choquant -> Explication pédagogique -> 3 solutions concrètes -> Conseiller disponible.",
+    "cta": "Demandez votre bilan gratuit de 20 minutes avec un conseiller.",
+    "poster_badge": "BILAN GRATUIT",
+    "poster_headline": "VOTRE ARGENT DORT. RÉVEILLEZ-LE.",
+    "photo_tags": [
+      "financial advisor meeting couple",
+      "savings growth concept",
+      "modern bank office"
+    ],
+    "video_concept": "Compteur qui fond : l'inflation en temps réel",
+    "video_hook": "Un billet qui se décolore lentement pendant qu'un compteur défile.",
+    "video_tags": [
+      "finance",
+      "money",
+      "business",
+      "office",
+      "investment"
+    ]
+  },
+  {
+    "id": "ad_construction_01",
+    "sector": "BTP, Construction & Rénovation",
+    "tags": "btp construction rénovation travaux chantier maçonnerie plomberie électricité peinture menuiserie architecte bâtiment villa carrelage aménagement",
+    "format": "POST",
+    "concept": "Le Chantier Livré à l'Heure (Fiabilité prouvée)",
+    "trigger": "Peur du chantier sans fin + Preuve visuelle",
+    "hook": "« Ça sera fini la semaine prochaine. » On a banni cette phrase. Voici notre planning, jour par jour.",
+    "body_structure": "Citation redoutée -> Engagement contractuel -> 3 preuves (planning partagé, photos quotidiennes, pénalités de retard) -> Avant/Après.",
+    "cta": "Demandez votre devis détaillé sous 48h — visite technique offerte.",
+    "poster_badge": "DÉLAIS CONTRACTUELS",
+    "poster_headline": "LIVRÉ. À LA DATE PROMISE.",
+    "photo_tags": [
+      "home renovation before after",
+      "construction workers modern site",
+      "modern villa interior finished"
+    ],
+    "video_concept": "Time-lapse : 60 jours de chantier en 15 secondes",
+    "video_hook": "Mur brut qui se transforme en salon lumineux au rythme d'un beat.",
+    "video_tags": [
+      "construction",
+      "renovation",
+      "building",
+      "architecture",
+      "interior"
+    ]
+  },
+  {
+    "id": "ad_craft_01",
+    "sector": "Artisanat, Terroir & Produits locaux",
+    "tags": "artisanat artisan fait main terroir produits locaux poterie tapis berbère zellige cuir maroquinerie miel huile d'olive coopérative bio authentique",
+    "format": "POST",
+    "concept": "Les Mains derrière l'Objet (Authenticité)",
+    "trigger": "Fierté culturelle + Rareté",
+    "hook": "Ce tapis a demandé 340 heures à Fatima. Il n'en existera jamais un deuxième.",
+    "body_structure": "Portrait de l'artisan -> Chiffre de savoir-faire -> 3 garanties (fait main, matières naturelles, commerce équitable) -> Pièce unique.",
+    "cta": "Commandez votre pièce unique — livraison soignée partout au Maroc.",
+    "poster_badge": "PIÈCE UNIQUE • FAIT MAIN",
+    "poster_headline": "340 HEURES. UNE SEULE PIÈCE.",
+    "photo_tags": [
+      "artisan hands weaving carpet",
+      "moroccan pottery handmade",
+      "handcrafted leather workshop"
+    ],
+    "video_concept": "Macro ASMR : les gestes de l'artisan en gros plan",
+    "video_hook": "Son d'un métier à tisser, gros plan sur des doigts qui nouent la laine.",
+    "video_tags": [
+      "craft",
+      "handmade",
+      "artisan",
+      "pottery",
+      "weaving"
+    ]
+  },
+  {
+    "id": "ad_event_01",
+    "sector": "Événementiel, Mariage & Traiteur",
+    "tags": "événementiel mariage traiteur fête anniversaire organisation événement salle décoration wedding planner séminaire soirée réception buffet",
+    "format": "POST",
+    "concept": "Le Jour J sans Stress (Délégation totale)",
+    "trigger": "Projection émotionnelle + Soulagement",
+    "hook": "Le jour de votre mariage, votre seul travail devrait être de pleurer de joie. Pas de rappeler le traiteur.",
+    "body_structure": "Scène émotionnelle -> Le chaos évité -> 3 piliers (coordination, traiteur, décoration) -> Témoignage d'un couple.",
+    "cta": "Réservez votre rendez-vous découverte — dates 2026 presque complètes.",
+    "poster_badge": "ORGANISATION CLÉ EN MAIN",
+    "poster_headline": "VIVEZ-LE. ON GÈRE LE RESTE.",
+    "photo_tags": [
+      "elegant wedding reception table",
+      "event decoration lights evening",
+      "catering buffet elegant"
+    ],
+    "video_concept": "Coulisses vs Salle : l'agitation invisible derrière la magie",
+    "video_hook": "Écran partagé : équipe qui s'active en cuisine / mariés qui dansent sereins.",
+    "video_tags": [
+      "wedding",
+      "party",
+      "celebration",
+      "event",
+      "dinner"
+    ]
+  },
+  {
+    "id": "ad_hotel_01",
+    "sector": "Hôtellerie, Riad & Hébergement",
+    "tags": "hôtel riad hébergement maison d'hôtes séjour chambre spa piscine vacances réservation week-end tourisme luxe médina accueil",
+    "format": "POST",
+    "concept": "La Porte qui change tout (Évasion immédiate)",
+    "trigger": "Désir d'évasion + Exclusivité",
+    "hook": "Derrière cette porte en cèdre de la médina : le silence, un patio fleuri et un thé qui vous attend.",
+    "body_structure": "Description sensorielle -> Contraste bruit/silence -> 3 expériences (hammam, terrasse, petit-déjeuner) -> Offre de saison.",
+    "cta": "Réservez en direct et profitez du petit-déjeuner offert.",
+    "poster_badge": "RÉSERVATION DIRECTE -10%",
+    "poster_headline": "ICI, LE TEMPS RALENTIT.",
+    "photo_tags": [
+      "moroccan riad courtyard pool",
+      "luxury hotel room morning light",
+      "rooftop terrace sunset medina"
+    ],
+    "video_concept": "Ouverture de porte : de la ruelle animée au patio silencieux",
+    "video_hook": "Brouhaha de la médina, une porte s'ouvre, silence total et chant d'oiseaux.",
+    "video_tags": [
+      "hotel",
+      "resort",
+      "pool",
+      "vacation",
+      "luxury"
+    ]
+  },
+  {
+    "id": "ad_agri_01",
+    "sector": "Agriculture, Agroalimentaire & Distribution",
+    "tags": "agriculture agroalimentaire ferme fruits légumes primeur coopérative agricole distribution grossiste export dattes agrumes irrigation produits frais",
+    "format": "POST",
+    "concept": "Du Champ à l'Assiette en 24h (Fraîcheur prouvée)",
+    "trigger": "Confiance + Traçabilité",
+    "hook": "Ces tomates étaient encore sur la plante hier à 6h du matin. Combien de temps ont passé les vôtres en entrepôt ?",
+    "body_structure": "Question de fraîcheur -> Circuit court expliqué -> 3 preuves (récolte du jour, sans intermédiaire, traçabilité) -> Abonnement.",
+    "cta": "Commandez votre panier frais — livraison demain matin.",
+    "poster_badge": "RÉCOLTÉ HIER",
+    "poster_headline": "LA FRAÎCHEUR, ÇA SE PROUVE.",
+    "photo_tags": [
+      "fresh vegetables farm harvest",
+      "farmer field morning",
+      "fresh produce basket"
+    ],
+    "video_concept": "Chrono 24h : de la cueillette à la table familiale",
+    "video_hook": "Aube sur un champ, mains qui cueillent, coupe sur une salade servie.",
+    "video_tags": [
+      "farm",
+      "vegetables",
+      "harvest",
+      "agriculture",
+      "fresh"
+    ]
+  },
+  {
+    "id": "ad_legal_01",
+    "sector": "Conseil, Juridique & Services aux entreprises",
+    "tags": "avocat juridique conseil consulting cabinet notaire droit des affaires création d'entreprise ressources humaines audit stratégie recrutement",
+    "format": "POST",
+    "concept": "L'Erreur à 100 000 DH (Prévention)",
+    "trigger": "Peur du risque + Autorité d'expert",
+    "hook": "Un contrat mal rédigé de 2 pages a coûté 100 000 DH à l'un de nos clients. Avant qu'il ne nous appelle.",
+    "body_structure": "Cas réel anonymisé -> Erreur fréquente expliquée -> 3 réflexes à adopter -> Offre d'audit.",
+    "cta": "Demandez un audit gratuit de vos contrats — réponse sous 72h.",
+    "poster_badge": "AUDIT OFFERT",
+    "poster_headline": "SIGNEZ SANS RISQUE.",
+    "photo_tags": [
+      "lawyer office meeting professional",
+      "business contract signing",
+      "consulting team modern office"
+    ],
+    "video_concept": "Le Détail qui coûte cher : zoom sur une clause piège",
+    "video_hook": "Zoom lent sur une ligne en petits caractères, bruit de tiroir-caisse.",
+    "video_tags": [
+      "office",
+      "business",
+      "meeting",
+      "contract",
+      "professional"
+    ]
+  },
+  {
+    "id": "ad_telecom_01",
+    "sector": "Électronique, Télécom & Réparation",
+    "tags": "téléphone smartphone électronique réparation écran informatique ordinateur accessoires télécom fibre internet box high-tech gadget",
+    "format": "POST",
+    "concept": "Réparé pendant votre café (Rapidité)",
+    "trigger": "Urgence + Garantie",
+    "hook": "Écran cassé à 10h, téléphone comme neuf à 10h45. Le temps de boire un café en face.",
+    "body_structure": "Situation stressante -> Promesse chrono -> 3 garanties (pièces d'origine, garantie 6 mois, devis gratuit) -> Localisation.",
+    "cta": "Passez sans rendez-vous ou envoyez une photo de votre écran sur WhatsApp.",
+    "poster_badge": "RÉPARÉ EN 45 MIN",
+    "poster_headline": "CASSÉ À 10H. RÉPARÉ À 10H45.",
+    "photo_tags": [
+      "smartphone screen repair technician",
+      "electronics repair workbench",
+      "modern phone store"
+    ],
+    "video_concept": "Reverse : du téléphone neuf à l'écran brisé (rembobinage)",
+    "video_hook": "Écran qui se brise au ralenti puis rembobinage rapide jusqu'au neuf.",
+    "video_tags": [
+      "smartphone",
+      "technology",
+      "repair",
+      "phone",
+      "electronics"
+    ]
+  },
+  {
+    "id": "ad_home_01",
+    "sector": "Décoration, Ameublement & Maison",
+    "tags": "décoration ameublement meubles maison intérieur salon canapé cuisine luminaire design aménagement home staging literie rangement",
+    "format": "POST",
+    "concept": "Une Pièce, Trois Changements (Transformation accessible)",
+    "trigger": "Désir de nouveauté + Accessibilité",
+    "hook": "Pas besoin de tout refaire. Trois pièces bien choisies et votre salon change de personnalité.",
+    "body_structure": "Promesse simple -> Avant/Après -> 3 pièces clés avec prix -> Conseil déco gratuit.",
+    "cta": "Envoyez une photo de votre salon : on vous propose 3 idées gratuites.",
+    "poster_badge": "CONSEIL DÉCO OFFERT",
+    "poster_headline": "3 PIÈCES. UN AUTRE SALON.",
+    "photo_tags": [
+      "modern living room interior design",
+      "cozy home decor details",
+      "scandinavian furniture bright room"
+    ],
+    "video_concept": "Transformation en 3 claps : salon terne vers salon inspirant",
+    "video_hook": "Clap de mains : un canapé apparaît. Clap : la lumière change. Clap : waouh.",
+    "video_tags": [
+      "interior",
+      "home",
+      "furniture",
+      "living room",
+      "decor"
+    ]
+  },
+  {
+    "id": "ad_pets_01",
+    "sector": "Animaux de compagnie & Vétérinaire",
+    "tags": "animaux chien chat vétérinaire animalerie croquettes toilettage pension animale soins animaux accessoires pet shop",
+    "format": "POST",
+    "concept": "Le Point de Vue du Chien (Humour + Émotion)",
+    "trigger": "Attachement émotionnel + Humour",
+    "hook": "Si votre chien pouvait écrire un avis, voici ce qu'il dirait de son dernier toilettage chez nous.",
+    "body_structure": "Narration à la 1re personne de l'animal -> Soins détaillés -> 3 garanties (produits doux, équipe passionnée, sans stress) -> Photo avant/après.",
+    "cta": "Réservez son prochain toilettage — un petit cadeau l'attend.",
+    "poster_badge": "ZÉRO STRESS GARANTI",
+    "poster_headline": "IL MÉRITE LE MEILLEUR.",
+    "photo_tags": [
+      "happy dog grooming salon",
+      "cute cat portrait",
+      "veterinarian with puppy"
+    ],
+    "video_concept": "POV Animal : la journée spa vue à hauteur de chien",
+    "video_hook": "Caméra à 40 cm du sol, queue qui remue, voix off humoristique du chien.",
+    "video_tags": [
+      "dog",
+      "cat",
+      "pet",
+      "puppy",
+      "animal"
+    ]
+  },
+  {
+    "id": "ad_energy_01",
+    "sector": "Énergie solaire & Environnement",
+    "tags": "énergie solaire panneaux photovoltaïques environnement écologie économie d'énergie électricité chauffe-eau solaire pompage durable recyclage",
+    "format": "POST",
+    "concept": "La Facture qui fond (Économie chiffrée)",
+    "trigger": "Gain financier + Fierté écologique",
+    "hook": "Votre toit reçoit du soleil 300 jours par an. Pourquoi votre facture d'électricité ne le sait pas encore ?",
+    "body_structure": "Constat évident -> Calcul d'économie -> 3 preuves (installation en 2 jours, garantie 25 ans, retour sur investissement) -> Simulation.",
+    "cta": "Demandez votre simulation d'économies gratuite en 2 minutes.",
+    "poster_badge": "SIMULATION GRATUITE",
+    "poster_headline": "LE SOLEIL PAIE VOS FACTURES.",
+    "photo_tags": [
+      "solar panels house roof sunny",
+      "solar farm landscape",
+      "renewable energy installation"
+    ],
+    "video_concept": "Compteur inversé : la facture qui descend au fil du soleil",
+    "video_hook": "Lever de soleil sur un toit, chiffre de facture qui diminue en surimpression.",
+    "video_tags": [
+      "solar",
+      "energy",
+      "sun",
+      "environment",
+      "renewable"
+    ]
+  },
+  {
+    "id": "ad_jewelry_01",
+    "sector": "Bijouterie, Montres & Luxe",
+    "tags": "bijoux bijouterie joaillerie montre or argent bague collier fiançailles luxe cadeau diamant accessoires premium",
+    "format": "POST",
+    "concept": "L'Objet qui raconte une histoire (Héritage)",
+    "trigger": "Émotion + Statut",
+    "hook": "Dans 30 ans, quelqu'un ouvrira cet écrin et racontera votre histoire.",
+    "body_structure": "Projection dans le temps -> Savoir-faire -> 3 garanties (or certifié, gravure offerte, garantie à vie) -> Moment à offrir.",
+    "cta": "Prenez rendez-vous pour un essayage privé — gravure offerte ce mois-ci.",
+    "poster_badge": "GRAVURE OFFERTE",
+    "poster_headline": "FAIT POUR DURER. TOUJOURS.",
+    "photo_tags": [
+      "luxury jewelry close up",
+      "engagement ring elegant box",
+      "gold necklace elegant model"
+    ],
+    "video_concept": "Macro lumineuse : reflets d'or au ralenti",
+    "video_hook": "Écrin qui s'ouvre au ralenti, éclat de lumière sur une bague.",
+    "video_tags": [
+      "jewelry",
+      "gold",
+      "ring",
+      "luxury",
+      "diamond"
+    ]
+  },
+  {
+    "id": "ad_ngo_01",
+    "sector": "Association, ONG & Impact social",
+    "tags": "association ong solidarité bénévolat don caritatif impact social éducation enfants environnement collecte humanitaire volontariat",
+    "format": "POST",
+    "concept": "Le Pouvoir d'un Petit Geste (Impact concret)",
+    "trigger": "Empathie + Impact mesurable",
+    "hook": "100 DH, c'est un repas au restaurant. Ou les fournitures scolaires d'un enfant pour toute l'année.",
+    "body_structure": "Comparaison concrète -> Histoire d'un bénéficiaire -> 3 preuves de transparence -> Objectif de collecte.",
+    "cta": "Faites un don en 2 clics — lien en bio. Chaque dirham est tracé.",
+    "poster_badge": "100% TRACÉ",
+    "poster_headline": "UN GESTE. UNE ANNÉE CHANGÉE.",
+    "photo_tags": [
+      "children school supplies smiling",
+      "volunteers helping community",
+      "charity donation hands"
+    ],
+    "video_concept": "Split-screen : un ticket de caisse vs un cartable rempli",
+    "video_hook": "Ticket de 100 DH à gauche, à droite un enfant qui ouvre un cartable neuf.",
+    "video_tags": [
+      "children",
+      "volunteer",
+      "community",
+      "charity",
+      "school"
+    ]
+  }
+]

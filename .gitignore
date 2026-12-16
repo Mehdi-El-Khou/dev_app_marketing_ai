@@ -1,0 +1,46 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+
+# env files
+.env
+.env*.local
+
+# prisma
+/prisma/dev.db
+/prisma/dev.db-journal
+
+# generated visuals
+/public/generated/*
+!/public/generated/.gitkeep
+
+# python ai service
+/ai_service/.venv/
+/ai_service/__pycache__/
+*.pyc
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# AI service storage (generated visuals, search cache)
+/storage/
+
+# fichiers personnels / hors projet (non publiés)
+/Engagement_Commission_ARIF_LUXURY.pdf
+/tp_big_data/

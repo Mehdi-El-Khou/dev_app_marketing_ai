@@ -1,0 +1,14 @@
+# Microservice IA MarketGen — versions figées et testées (Windows / macOS / Linux)
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+google-genai==3.10.0
+scikit-learn==1.9.1
+numpy==2.5.5
+joblib==1.6.0
+httpx==0.29.0
+beautifulsoup4==4.15.0
+
+# Tests
+pytest==9.2.0

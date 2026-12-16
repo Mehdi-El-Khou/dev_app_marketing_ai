@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="1340" viewBox="0 0 1340 1340"><rect width="1340" height="1340" fill="#9CA3AF"/><svg x="30" y="310" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0F5FA"/><stop offset="1" stop-color="#FEF1DD"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B5FA5"/><stop offset="1" stop-color="#08345A"/></linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.2" fill="#0B5FA5" opacity="0.22"/></pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/><path d="M0 0H512 Q562.4 180 512 360 Q461.6 540 512 720H0Z" fill="url(#panel)"/><circle cx="256" cy="360" r="206.336" fill="#FFFFFF" opacity="0.07"/>
+     <circle cx="256" cy="360" r="159.744" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+     <circle cx="256" cy="360" r="133.12" fill="#FFFFFF" opacity="0.14"/>
+     <g transform="translate(182.8 286.8) scale(6.1013)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s-6.5-5.6-6.5-10.8a6.5 6.5 0 0 1 13 0c0 5.2-6.5 10.8-6.5 10.8z"/><circle cx="12" cy="10.5" r="2.4"/></g>
+     <circle cx="415.744" cy="240.192" r="15.9744" fill="#FFFFFF" opacity="0.7"/>
+     <circle cx="76.28799999999998" cy="453.18399999999997" r="10.649600000000001" fill="#FFFFFF" opacity="0.5"/><rect x="560.6" y="54.0" width="241.3" height="39.6" rx="19.8" fill="#0B5FA5" opacity="0.14"/>
+    <rect x="560.6" y="54.0" width="241.3" height="39.6" rx="19.8" fill="none" stroke="#0B5FA5" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="681.3" y="80.1" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18.0" font-weight="800" letter-spacing="2.52" fill="#0B5FA5">NOUVELLE LIGNE</text><text x="560.6" y="303.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#0B2038" text-anchor="start">Casablanca ⇄</text><text x="560.6" y="377.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#0B2038" text-anchor="start">Marrakech en 3h</text><text x="560.6" y="436.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="500" fill="#687584" text-anchor="start">Départs quotidiens, wifi à bord.</text><circle cx="585.8" cy="640.8" r="25.2" fill="#0B5FA5"/>
+  <text x="585.8" y="648.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20.2" font-weight="800" fill="#FFFFFF">AC</text>
+  <text x="626.1" y="648.2" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#0B2038">Atlas Cargo Express</text></svg></svg>
